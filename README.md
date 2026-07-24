@@ -1,1 +1,2 @@
-# nalarabia-complaint-bot
+# NAL Arabia Complaint Bot
+Starter project.
